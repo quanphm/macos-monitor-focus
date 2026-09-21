@@ -1,0 +1,57 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "display-focus",
+  "title": "Display Focus",
+  "description": "Jump keyboard focus to the frontmost window on a specific monitor, and rename your displays.",
+  "icon": "icon.png",
+  "author": "quanpham",
+  "categories": ["System"],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "displays",
+      "title": "Displays",
+      "subtitle": "Display Focus",
+      "description": "List connected displays, focus one, or rename it.",
+      "mode": "view"
+    },
+    {
+      "name": "focus-1",
+      "title": "Focus Display 1",
+      "description": "Focus the frontmost window on display 1 (the menu-bar display).",
+      "mode": "no-view"
+    },
+    {
+      "name": "focus-2",
+      "title": "Focus Display 2",
+      "description": "Focus the frontmost window on display 2.",
+      "mode": "no-view"
+    },
+    {
+      "name": "focus-3",
+      "title": "Focus Display 3",
+      "description": "Focus the frontmost window on display 3.",
+      "mode": "no-view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^2.4.1",
+    "@raycast/utils": "^2.3.1"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.2.0",
+    "@types/node": "22.19.17",
+    "@types/react": "19.0.10",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0",
+    "react-devtools": "6.1.1",
+    "typescript": "^5.9.0"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "publish": "npx @raycast/api@latest publish"
+  }
+}
