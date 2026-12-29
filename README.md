@@ -3,8 +3,8 @@
 One key per monitor. Press it and keyboard focus jumps to the frontmost window on that monitor.
 
 ```
-⌥⌘←  →  Built-in Retina Display   (the menu-bar display)
-⌥⌘→  →  External Monitors
+⌃⌥H  →  Built-in Retina Display   (the menu-bar display)
+⌃⌥L  →  External Monitors
 ```
 
 Works from any application. A Raycast extension provides the UI: a live list of displays, focus
@@ -35,7 +35,7 @@ because only Command Line Tools is installed on this machine.
 for free.
 
 ```
-Hammerspoon  ──  owns hotkeys (⌥⌘←/→) + window logic (Accessibility API)
+Hammerspoon  ──  owns hotkeys (⌃⌥H/L) + window logic (Accessibility API)
       ▲
       │  hs.ipc unix socket     /opt/homebrew/bin/hs -c 'return listDisplaysJSON()'
       │
