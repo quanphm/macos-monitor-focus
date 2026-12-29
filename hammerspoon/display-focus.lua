@@ -25,20 +25,23 @@ local M = {}
 --------------------------------------------------------------------------------
 
 local CONFIG = {
-  -- Left and right jump straight to a specific display, in slot order:
-  -- slot 1 is the menu-bar display, slot 2 the next one along.
+  -- H and L jump straight to a specific display, in slot order:
+  -- slot 1 (H) is the menu-bar display, slot 2 (L) the next one along.
   --
-  -- Fixed slots, not spatial directions: the ARZOPA sits ABOVE the built-in
+  -- Slots are positional, not spatial: the ARZOPA sits ABOVE the built-in
   -- display (y = -1080 vs y = 0), so a spatial "left" would have no display
-  -- to move to and that key would be dead.
+  -- to move to and that key would be dead. H/L are just left/right mnemonics.
   --
   -- Avoid the tempting chords: plain ctrl+number is claimed by macOS
   -- "Switch to Desktop N", plain opt+number types special characters
-  -- (opt-1 is "¡"), ctrl+letter collides with terminal control characters,
-  -- and cmd+number stops tabs switching in browsers and Finder.
+  -- (opt-1 is "¡"), bare ctrl+letter collides with terminal control
+  -- characters, cmd+number stops tabs switching in browsers and Finder,
+  -- cmd+alt+left/right switches browser tabs, cmd+alt+h hides other apps,
+  -- and cmd+alt+l opens Downloads in Safari. Hammerspoon claims Ctrl+Alt+H/L
+  -- globally, so the chord wins over the app while it is loaded.
   binds = {
-    { mods = { "cmd", "alt" }, key = "left", slot = 1 },
-    { mods = { "cmd", "alt" }, key = "right", slot = 2 },
+    { mods = { "ctrl", "alt" }, key = "h", slot = 1 },
+    { mods = { "ctrl", "alt" }, key = "l", slot = 2 },
   },
 
   -- Move the pointer to the focused window. Needed because with

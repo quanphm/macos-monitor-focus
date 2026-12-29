@@ -167,5 +167,5 @@ cat <<'EOF'
        System Settings -> Privacy & Security -> Accessibility -> enable Hammerspoon
   2. Start the Raycast extension:
        cd raycast-extension && npm install && npm run dev
-  3. Press Ctrl+Option+1 / Ctrl+Option+2 to jump focus between displays.
+  3. Press Ctrl+Option+H / Ctrl+Option+L to jump focus between displays.
 EOF
